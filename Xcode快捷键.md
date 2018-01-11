@@ -17,3 +17,6 @@
 
 #### 用另一个窗口打开同一个项目
 >command + shift + t
+
+#### .h & .m 切换
+>command + ctrl + up / down
