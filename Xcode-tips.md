@@ -14,6 +14,11 @@
 #### 清楚缓存
 >command + shift + k
 
+####复制代码块
+1. Command + Shift + G. 前往如下路径的文件夹 
+2. 路径 : ~/Library/Developer/Xcode/UserData/CodeSnippets 
+3. 把文件夹内部的文件复制, 粘贴到另一台电脑的Xcode同样的文件夹中即可 
+4. 重启xcode 
 
 #### 用另一个窗口打开同一个项目
 >command + shift + t
